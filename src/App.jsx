@@ -6,6 +6,7 @@ import Destinations from './pages/Destinations';
 import Book from './pages/Book';
 import About from './pages/About';
 import Contact from './pages/Contact';
+import Confirmation from './pages/Confirmation';
 
 export default function App() {
   return (
@@ -19,6 +20,7 @@ export default function App() {
             <Route path="/book/:id" element={<Book />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/confirmation" element={<Confirmation />} />
           </Routes>
         </main>
         <Footer />

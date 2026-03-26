@@ -1,0 +1,36 @@
+{
+  "footer": {
+    "description": "Créez des aventures inoubliables au Pays des Mille Collines depuis 2018.",
+    "quickLinks": "Liens Rapides",
+    "services": "Nos Services",
+    "getInTouch": "Contactez-Nous",
+    "home": "Accueil",
+    "destinations": "Destinations",
+    "aboutUs": "À Propos",
+    "contact": "Contact",
+    "gorillaTrekking": "Randonnée des Gorilles",
+    "safariAdventures": "Aventures Safari",
+    "culturalTours": "Visites Culturelles",
+    "luxuryAccommodations": "Hébergements de Luxe",
+    "lakeKivuRetreats": "Retraites au Lac Kivu",
+    "copyright": "Créez des aventures au Pays des Mille Collines. Tous droits réservés.",
+    "email": "bookings@rwandatours.com",
+    "phone": "+250 794 096 114",
+    "twitter": "Twitter",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "whatsapp": "WhatsApp"
+  },
+  "nav": {
+    "home": "Accueil",
+    "destinations": "Destinations",
+    "about": "À Propos",
+    "contact": "Contact",
+    "bookNow": "Réserver"
+  },
+  "hero": {
+    "title": "Découvrez la Beauté du Rwanda",
+    "subtitle": "Vivez l'expérience du Pays des Mille Collines avec nos visites guidées par des experts",
+    "cta": "Commencez Votre Aventure"
+  }
+}

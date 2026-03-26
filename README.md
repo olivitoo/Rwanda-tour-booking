@@ -1,16 +1,59 @@
-# React + Vite
+# Rwanda Tours Booking Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🚀 Quick Start
 
-Currently, two official plugins are available:
+```bash
+npm install
+npm run dev
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Visit [http://localhost:5173](http://localhost:5173) (or port shown)
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Responsive Design**: Mobile-first, Tailwind CSS 4
+- **Modern Stack**: React 19, Vite 8, React Router 7
+- **Pages**: Home, Destinations, About, Contact, Book, Confirmation
+- **Interactive Booking**: Form with mock submission & confirmation page
+- **Beautiful UI**: Hero sliders, animations, gradients
+- **Production Ready**: `npm run build` → dist/ folder
 
-## Expanding the ESLint configuration
+## 📱 Pages & Flow
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. `/` - Hero + Featured tours
+2. `/destinations` - Tour catalog → Book buttons
+3. `/book/:id` - Booking form → Submit → `/confirmation`
+4. `/about` - Company story & team
+5. `/contact` - Contact form & details
+
+## 🛠️ Scripts
+
+- `npm run dev` - Development server
+- `npm run build` - Production build (dist/)
+- `npm run preview` - Preview production build
+- `npm run lint` - ESLint check
+
+## 📁 Project Structure
+
+```
+src/
+├── pages/     # Route components
+├── components/ # Navbar, Footer
+├── App.jsx    # Router setup
+└── main.jsx   # Entry point
+```
+
+## 🌟 Test Booking Flow
+
+1. Go to `/destinations`
+2. Click "Book Now" on any tour
+3. Fill form → Submit
+4. See confirmation with your data!
+
+## 🔮 Future Enhancements
+
+- Authentication (Login/Register)
+- Real backend (Node/Supabase)
+- Stripe payments
+- Admin dashboard
+- Email notifications

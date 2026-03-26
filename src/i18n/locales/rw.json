@@ -1,0 +1,36 @@
+{
+  "footer": {
+    "description": "Duhanga ingendo zidatebuka mu Gihugu c'Imisozi Igihumbi kuva 2018.",
+    "quickLinks": "Ihuza Ryihuse",
+    "services": "Serivisi Zacu",
+    "getInTouch": "Twandikire",
+    "home": "Ahabanza",
+    "destinations": "Aho Ugenza",
+    "aboutUs": "Ibyacu",
+    "contact": "Twandikire",
+    "gorillaTrekking": "Kureba Ingagi",
+    "safariAdventures": "Ingendo za Safari",
+    "culturalTours": "Ingendo z'Umuco",
+    "luxuryAccommodations": "Aho Kuryama by'Agaciro",
+    "lakeKivuRetreats": "Ikiruhuko cy'Ikiyaga cya Kivu",
+    "copyright": "Duhanga ingendo mu Gihugu c'Imisozi Igihumbi. Uburenganzira bwose burazigamwa.",
+    "email": "bookings@rwandatours.com",
+    "phone": "+250 794 096 114",
+    "twitter": "Twitter",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "whatsapp": "WhatsApp"
+  },
+  "nav": {
+    "home": "Ahabanza",
+    "destinations": "Aho Ugenza",
+    "about": "Ibyacu",
+    "contact": "Twandikire",
+    "bookNow": "Hitamo"
+  },
+  "hero": {
+    "title": "Suzuma Ubwiza bw'u Rwanda",
+    "subtitle": "Uramutse mu Gihugu c'Imisozi Igihumbi n'ingendo zacu ziyobowe n'impuguke",
+    "cta": "Tangira Ingendo"
+  }
+}

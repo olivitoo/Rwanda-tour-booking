@@ -1,0 +1,36 @@
+{
+  "footer": {
+    "description": "Crafting unforgettable adventures in the Land of a Thousand Hills since 2018.",
+    "quickLinks": "Quick Links",
+    "services": "Our Services",
+    "getInTouch": "Get In Touch",
+    "home": "Home",
+    "destinations": "Destinations",
+    "aboutUs": "About Us",
+    "contact": "Contact",
+    "gorillaTrekking": "Gorilla Trekking",
+    "safariAdventures": "Safari Adventures",
+    "culturalTours": "Cultural Tours",
+    "luxuryAccommodations": "Luxury Accommodations",
+    "lakeKivuRetreats": "Lake Kivu Retreats",
+    "copyright": "Crafting adventures in the Land of a Thousand Hills. All rights reserved.",
+    "email": "bookings@rwandatours.com",
+    "phone": "+250 794 096 114",
+    "twitter": "Twitter",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "whatsapp": "WhatsApp"
+  },
+  "nav": {
+    "home": "Home",
+    "destinations": "Destinations",
+    "about": "About",
+    "contact": "Contact",
+    "bookNow": "Book Now"
+  },
+  "hero": {
+    "title": "Discover the Beauty of Rwanda",
+    "subtitle": "Experience the Land of a Thousand Hills with our expert-guided tours",
+    "cta": "Start Your Adventure"
+  }
+}
