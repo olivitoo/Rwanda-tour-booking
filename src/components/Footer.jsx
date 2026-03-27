@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { useNavigate } from 'react-router-dom';
 
 export default function Footer() {
   const { t } = useTranslation();
@@ -37,7 +38,7 @@ export default function Footer() {
                   RwandaTours
                 </h3>
                 <p className="text-gray-400 text-lg text-center lg:text-left leading-relaxed max-w-md">
-                  {t ? t('footer.description') : "Crafting unforgettable adventures in the Land of a Thousand Hills since 2018."}
+                  {t ? t('description') : "Crafting unforgettable adventures in the Land of a Thousand Hills since 2018."}
                 </p>
               </div>
             </div>
@@ -45,13 +46,13 @@ export default function Footer() {
             {/* Quick Links */}
             <div>
               <h4 className="text-xl font-bold text-white mb-6 flex items-center gap-2">
-                {t ? t('footer.quickLinks') : "Quick Links"}
+                {t ? t('quickLinks') : "Quick Links"}
                 <span className="w-2 h-2 bg-gradient-to-r from-teal-400 to-emerald-400 rounded-full" />
               </h4>
               <ul className="space-y-3">
                 <li>
                   <Link to="/" className="text-gray-400 hover:text-teal-300 font-medium transition-all duration-300 hover:translate-x-2 flex items-center group">
-                    {t ? t('footer.home') : "Home"}
+                    {t ? t('home') : "Home"}
                     <svg className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />
                     </svg>
@@ -59,7 +60,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <Link to="/destinations" className="text-gray-400 hover:text-teal-300 font-medium transition-all duration-300 hover:translate-x-2 flex items-center group">
-                    {t ? t('footer.destinations') : "Destinations"}
+                    {t ? t('destinations') : "Destinations"}
                     <svg className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />
                     </svg>
@@ -67,7 +68,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <Link to="/about" className="text-gray-400 hover:text-teal-300 font-medium transition-all duration-300 hover:translate-x-2 flex items-center group">
-                    {t ? t('footer.aboutUs') : "About Us"}
+                    {t ? t('aboutUs') : "About Us"}
                     <svg className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />
                     </svg>
@@ -75,7 +76,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <Link to="/contact" className="text-gray-400 hover:text-teal-300 font-medium transition-all duration-300 hover:translate-x-2 flex items-center group">
-                    {t ? t('footer.contact') : "Contact"}
+                    {t ? t('contact') : "Contact"}
                     <svg className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />
                     </svg>
@@ -84,35 +85,52 @@ export default function Footer() {
               </ul>
             </div>
 
-            {/* Services */}
-            <div>
-              <h4 className="text-xl font-bold text-white mb-6 flex items-center gap-2">
-                {t ? t('footer.services') : "Our Services"}
-                <span className="w-2 h-2 bg-gradient-to-r from-teal-400 to-emerald-400 rounded-full" />
-              </h4>
-              <ul className="space-y-3">
-                <li className="text-gray-400 hover:text-emerald-300 cursor-pointer transition-all duration-300 hover:translate-x-2">
-                  {t ? t('footer.gorillaTrekking') : "Gorilla Trekking"}
-                </li>
-                <li className="text-gray-400 hover:text-emerald-300 cursor-pointer transition-all duration-300 hover:translate-x-2">
-                  {t ? t('footer.safariAdventures') : "Safari Adventures"}
-                </li>
-                <li className="text-gray-400 hover:text-emerald-300 cursor-pointer transition-all duration-300 hover:translate-x-2">
-                  {t ? t('footer.culturalTours') : "Cultural Tours"}
-                </li>
-                <li className="text-gray-400 hover:text-emerald-300 cursor-pointer transition-all duration-300 hover:translate-x-2">
-                  {t ? t('footer.luxuryAccommodations') : "Luxury Accommodations"}
-                </li>
-                <li className="text-gray-400 hover:text-emerald-300 cursor-pointer transition-all duration-300 hover:translate-x-2">
-                  {t ? t('footer.lakeKivuRetreats') : "Lake Kivu Retreats"}
-                </li>
-              </ul>
-            </div>
+           
+
+{/* Services */}
+<div>
+  <h4 className="text-xl font-bold text-white mb-6 flex items-center gap-2">
+    {t ? t('services') : "Our Services"}
+    <span className="w-2 h-2 bg-gradient-to-r from-teal-400 to-emerald-400 rounded-full" />
+  </h4>
+  <ul className="space-y-3">
+    <li 
+      className="text-gray-400 hover:text-emerald-300 cursor-pointer transition-all duration-300 hover:translate-x-2"
+      onClick={() => navigate('/services/gorilla-trekking')}
+    >
+      {t ? t('gorillaTrekking') : "Gorilla Trekking"}
+    </li>
+    <li 
+      className="text-gray-400 hover:text-emerald-300 cursor-pointer transition-all duration-300 hover:translate-x-2"
+      onClick={() => navigate('/services/safari-adventures')}
+    >
+      {t ? t('safariAdventures') : "Safari Adventures"}
+    </li>
+    <li 
+      className="text-gray-400 hover:text-emerald-300 cursor-pointer transition-all duration-300 hover:translate-x-2"
+      onClick={() => navigate('/services/cultural-tours')}
+    >
+      {t ? t('culturalTours') : "Cultural Tours"}
+    </li>
+    <li 
+      className="text-gray-400 hover:text-emerald-300 cursor-pointer transition-all duration-300 hover:translate-x-2"
+      onClick={() => navigate('/services/luxury-accommodations')}
+    >
+      {t ? t('luxuryAccommodations') : "Luxury Accommodations"}
+    </li>
+    <li 
+      className="text-gray-400 hover:text-emerald-300 cursor-pointer transition-all duration-300 hover:translate-x-2"
+      onClick={() => navigate('/services/lake-kivu-retreats')}
+    >
+      {t ? t('lakeKivuRetreats') : "Lake Kivu Retreats"}
+    </li>
+  </ul>
+</div>
 
             {/* Contact */}
             <div>
               <h4 className="text-xl font-bold text-white mb-6 flex items-center gap-2">
-                {t ? t('footer.getInTouch') : "Get In Touch"}
+                {t ? t('Touch') : "Get In Touch"}
                 <span className="w-2 h-2 bg-gradient-to-r from-teal-400 to-emerald-400 rounded-full" />
               </h4>
               <div className="space-y-4">
@@ -122,7 +140,8 @@ export default function Footer() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V9a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
                     </svg>
                   </div>
-                  {t ? t('footer.email') : "bookings@rwandatours.com"}
+                  
+                  {t ? t('ntirenganyaolivier78@gmail.com') : "ntirenganyaolivier78@gmail.com"}
                 </div>
                 <div className="flex items-center gap-3 text-gray-400 hover:text-emerald-300 transition-all duration-300 group">
                   <div className="w-10 h-10 bg-emerald-500/20 backdrop-blur rounded-2xl flex items-center justify-center">
@@ -130,7 +149,7 @@ export default function Footer() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
                     </svg>
                   </div>
-                  {t ? t('footer.phone') : "+250 794 096 114"}
+                  {t ? t('+250 794 096 114') : "+250 794 096 114"}
                 </div>
               </div>
             </div>
